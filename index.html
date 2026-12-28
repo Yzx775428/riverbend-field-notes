@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A fictional editorial journal of the Lower Reach.">
+  <title>Riverbend Field Notes | The Lower Reach</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="dispatches.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#journal">Skip to the journal</a>
+<header class="mast wrap" id="top">
+  <a class="brand" href="#top" aria-label="Riverbend journal, top of page">
+    <img alt="" width="36" height="36" src="assets/mark.svg"><span>RIVERBEND<small>THE LOWER REACH</small></span>
+  </a>
+  <nav class="mast-nav" aria-label="Main">
+    <a href="#journal">Journal</a><a href="#about">About</a>
+  </nav>
+  <p class="mast-issue"><span class="dot" aria-hidden="true"></span> Issue 01 <span class="mast-year">/ Autumn 2026</span></p>
+</header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="title">
+    <div class="intro-title">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> A JOURNAL OF THE LOWER REACH</p>
+      <h1 id="title">Field Notes<span>.</span></h1>
+    </div>
+    <p class="intro-dek">An occasional record of life along one bend in an imagined river.</p>
+  </section>
+  <section class="feature" aria-labelledby="feature-title">
+    <figure>
+      <img id="lead-art" src="assets/river.svg" width="960" height="540" alt="Illustrated overhead map of a winding river, reed beds and meadow">
+      <figcaption><span>PLATE 01 · LOWER REACH</span><span>FIELD SKETCH / NOT TO SCALE</span></figcaption>
+    </figure>
+    <div class="feature-copy">
+      <p class="feature-kicker eyebrow"><span></span> THE LEAD DISPATCH</p>
+      <p id="feature-meta" class="meta"></p>
+      <h2 id="feature-title"></h2>
+      <p id="feature-dek" class="lede"></p>
+      <button id="lead-button" class="read-button" type="button">Read the dispatch <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 12h16m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+  </section>
+  <section id="journal" class="journal" aria-labelledby="journal-title">
+    <div class="section-head">
+      <div><p class="eyebrow">THE INDEX</p><h2 id="journal-title">Latest dispatches</h2></div>
+      <p id="count" class="count" role="status" aria-live="polite" aria-atomic="true"></p>
+    </div>
+    <div class="toolbar" aria-label="Find a dispatch">
+      <div class="categories" role="group" aria-label="Filter by topic">
+        <button data-category="All" aria-pressed="true" type="button">All</button>
+        <button data-category="Habitat" aria-pressed="false" type="button">Habitat</button>
+        <button data-category="Birds" aria-pressed="false" type="button">Birds</button>
+        <button data-category="Trails" aria-pressed="false" type="button">Trails</button>
+      </div>
+      <div class="lookup">
+        <label class="search" for="search">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.6"/></svg>
+          <span class="sr-only">Search dispatches</span>
+          <input id="search" type="search" placeholder="Search dispatches" autocomplete="off">
+        </label>
+        <label for="sort" class="sr-only">Sort by publication date</label>
+        <select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+      </div>
+    </div>
+    <div class="cards" id="stories"></div>
+    <template id="empty-template">
+      <div class="empty"><p class="eyebrow">NOTHING IN THIS PART OF THE INDEX</p><h3>No matching dispatches</h3><p>Try another word or topic.</p><button class="read-button" id="reset" type="button">Reset filters</button></div>
+    </template>
+    <noscript><p class="empty">Enable JavaScript to search and read the journal. All files are local.</p></noscript>
+  </section>
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div><p class="eyebrow">THE JOURNAL</p><h2 id="about-title">From the Lower Reach.</h2></div>
+    <div><p>One river valley, three ways of looking: the places that hold water, the birds above it, and the paths along the edge.</p><p>Riverbend is a fictional publication. Its dispatches, locations and illustrations were created for this edition.</p></div>
+  </section>
+</main>
+<footer class="footer wrap"><span>RIVERBEND · FIELD NOTES</span><span>ISSUE 01 / 2026</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+<dialog id="article-dialog" aria-labelledby="article-title">
+  <div class="dialog-top">
+    <p class="eyebrow">RIVERBEND · DISPATCH</p>
+    <button class="icon-button" id="close" type="button" aria-label="Close dispatch" autofocus><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.7"/></svg></button>
+  </div>
+  <p id="article-meta" class="meta"></p>
+  <h2 id="article-title"></h2>
+  <p id="article-dek" class="article-dek"></p>
+  <figure class="article-figure"><img id="article-art" width="960" height="540" alt=""><figcaption id="article-caption"></figcaption></figure>
+  <div class="article-body" id="article-body"></div>
+</dialog>
+</body>
+</html>

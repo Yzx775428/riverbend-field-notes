@@ -1,0 +1,59 @@
+{
+  "total": 9,
+  "passed": 9,
+  "results": [
+    {
+      "check": "Complete four-part bundle and rights file",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "Eight unique dispatch IDs in canonical chronological order",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "Habitat 3 / Birds 3 / Trails 2",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "Reference and CSV data match input",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "Nine unique local art files, two distinct layout sheets, valid SVG XML",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "Reference does not depend on external connections or code",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "Text/background pairs reach 4.5:1; subtle sage scrollbar contrast separately checked",
+      "passed": true,
+      "detail": {
+        "body on paper": 11.7,
+        "muted on paper": 6.02,
+        "metadata on pale green": 5.46,
+        "topic on pale green": 6.31,
+        "topic on paper": 6.96,
+        "white on button": 12.46,
+        "scroll thumb on track": 1.45
+      }
+    },
+    {
+      "check": "All browser evidence assertions passed, no errors or external requests",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check": "Twelve real PNG screenshots match required dimensions",
+      "passed": true,
+      "detail": true
+    }
+  ]
+}

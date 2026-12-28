@@ -1,0 +1,9 @@
+id,category,date,title,art_file,display_order,reading_minutes
+river,Habitat,2026-09-21,"Where the river bends again",river.svg,1,2
+bird,Birds,2026-09-18,"The first song at the willow",bird.svg,2,1
+trail,Trails,2026-09-14,"A walk along the old towpath",trail.svg,3,1
+reed,Habitat,2026-09-12,"The edge of the reed bed",reed.svg,4,1
+heron,Birds,2026-09-08,"The long wait at Grey Pool",heron.svg,5,1
+ridge,Trails,2026-09-04,"The path above the alder gate",ridge.svg,6,1
+seed,Habitat,2026-09-02,"What the gravel bar kept",seed.svg,7,1
+dusk,Birds,2026-08-29,"Three passes at dusk",dusk.svg,8,1

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-labelledby="t">
+<title id="t">Riverbend desktop layout brief, 1440 by 900</title>
+<rect width="1440" height="900" fill="#f5f1e5"/>
+<g font-family="Arial,sans-serif" fill="#18352f">
+  <path d="M72 62h1296M72 735h1296m-1296 57h1296" fill="none" stroke="#b5bca4"/>
+  <text x="72" y="39" font-size="16" font-weight="700" letter-spacing="3">RIVERBEND</text>
+  <text x="622" y="39" font-size="14">JOURNAL      ABOUT</text>
+  <text x="1368" y="39" font-size="14" text-anchor="end">DESKTOP / 1440 × 900</text>
+  <text x="72" y="116" font-size="14" fill="#80401f" letter-spacing="3">01 / MASTHEAD + INTRODUCTION</text>
+  <text x="67" y="209" font-family="Georgia,serif" font-size="98" letter-spacing="-5">Field Notes.</text>
+  <path d="M1090 126v82" fill="none" stroke="#b5bca4"/>
+  <text x="1114" y="155" font-family="Georgia,serif" font-size="24">Two or three lines</text><text x="1114" y="183" font-family="Georgia,serif" font-size="24">of editorial intro</text>
+  <rect x="72" y="256" width="1296" height="358" rx="4" fill="#e6e8d4" stroke="#b5bca4"/>
+  <clipPath id="crop"><rect x="73" y="257" width="792" height="356" rx="3"/></clipPath>
+  <g clip-path="url(#crop)">
+    <rect x="73" y="257" width="792" height="356" fill="#a4b68b"/>
+    <path d="M28 572c178 26 242-215 432-152s151 110 296 6l165-168" fill="none" stroke="#dbd5a5" stroke-width="98"/>
+    <path d="M28 572c178 26 242-215 432-152s151 110 296 6l165-168" fill="none" stroke="#3f7972" stroke-width="74"/>
+    <path d="M28 570c178 26 242-215 432-152s151 110 296 6l165-168" fill="none" stroke="#9bbc9b" stroke-width="2"/>
+    <text x="99" y="297" font-size="13" font-weight="700" fill="#18352f" letter-spacing="2">02 / ORIGINAL LEAD PLATE</text>
+    <rect x="95" y="568" width="750" height="25" rx="2" fill="#19362c"/>
+    <text x="108" y="585" font-size="11" fill="#f5f1e5" letter-spacing="2">PLATE LABEL AND ORIGINAL ART CREDIT</text>
+  </g>
+  <text x="919" y="315" font-size="13" fill="#80401f" letter-spacing="2">03 / PINNED STORY</text>
+  <text x="919" y="372" font-family="Georgia,serif" font-size="51">Where the river</text>
+  <text x="919" y="428" font-family="Georgia,serif" font-size="51">bends again</text>
+  <text x="919" y="474" font-size="17">A short editorial summary.</text>
+  <rect x="919" y="510" width="175" height="44" rx="4" fill="#18352f"/>
+  <text x="936" y="538" font-size="15" fill="#f5f1e5" font-weight="700">Read the dispatch →</text>
+  <text x="72" y="665" font-size="13" fill="#80401f" letter-spacing="2">04 / FILTERABLE INDEX</text>
+  <text x="72" y="713" font-family="Georgia,serif" font-size="42">Latest dispatches</text>
+  <text x="1368" y="711" font-size="15" text-anchor="end">live result count</text>
+  <rect x="72" y="743" width="48" height="42" rx="4" fill="#18352f"/>
+  <text x="84" y="770" fill="#f5f1e5" font-size="14">All</text>
+  <text x="138" y="770" font-size="14">Habitat</text><text x="215" y="770" font-size="14">Birds</text><text x="274" y="770" font-size="14">Trails</text>
+  <rect x="1015" y="743" width="207" height="42" rx="4" fill="#fcf8ee" stroke="#b5bca4"/>
+  <text x="1032" y="769" font-size="14">Search dispatches</text>
+  <rect x="1234" y="743" width="134" height="42" rx="4" fill="none" stroke="#b5bca4"/>
+  <text x="1250" y="769" font-size="14">Newest first</text>
+  <rect x="72" y="817" width="416" height="141" rx="4" fill="#a3b08c"/>
+  <rect x="512" y="817" width="416" height="141" rx="4" fill="#c9b386"/>
+  <rect x="952" y="817" width="416" height="141" rx="4" fill="#8ea38a"/>
+  <text x="88" y="850" font-size="13" letter-spacing="2">CARD 01</text><text x="528" y="850" font-size="13" letter-spacing="2">CARD 02</text><text x="968" y="850" font-size="13" letter-spacing="2">CARD 03</text>
+</g>
+</svg>

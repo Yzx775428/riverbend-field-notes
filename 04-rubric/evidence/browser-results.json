@@ -1,0 +1,715 @@
+{
+  "timestamp": "2026-12-28T10:55:44.994Z",
+  "browser": "Edg/159.0.4402.78",
+  "platform": "win32",
+  "hostMode": "Fresh browser profile with GPU disabled; mobile touch emulation, not a physical phone.",
+  "total": 105,
+  "passed": 105,
+  "results": [
+    {
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "mobile": false
+      },
+      "dims": {
+        "width": 1440,
+        "height": 900,
+        "viewport": 1430,
+        "scroll": 1430
+      },
+      "checks": [
+        {
+          "id": "V01",
+          "label": "Exact viewport, no horizontal page overflow",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V02",
+          "label": "Feature and panel are disjoint; desktop side by side, narrow widths stacked",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V03",
+          "label": "One, two, or three independent card columns at intended breakpoints",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V04",
+          "label": "Loaded hero; no article image source is anonymous",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V05",
+          "label": "Topic toggle, search, select, and lead button each at least 44 CSS px high",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S01",
+          "label": "Viewport, body, modal and content use matching native thin sage-green scrollbar colors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F01",
+          "label": "Default lists all eight in newest-first order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A01",
+          "label": "Landmarks, named toolbar group, live count and labeled inputs",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S02",
+          "label": "Native page scroll by Page Down actually moves the viewport",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02-Habitat",
+          "label": "Habitat exact IDs, count and single selected topic",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02-Birds",
+          "label": "Birds exact IDs, count and single selected topic",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02-Trails",
+          "label": "Trails exact IDs, count and single selected topic",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03",
+          "label": "Typed case-insensitive matching with surrounding spaces",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F04",
+          "label": "Search also matches story body text",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F05",
+          "label": "Topic intersects query and exposes a zero-state reset",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F11",
+          "label": "Pinned lead is unchanged by filtering to zero results",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F06",
+          "label": "Reset clears both controls and returns keyboard focus to search",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F07",
+          "label": "Oldest sort exactly reverses the eight ISO dates",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F08",
+          "label": "Newest sort restores expected date order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F12",
+          "label": "Filter and search persist after reading; current card regains focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F09",
+          "label": "Keyboard opens the correct lead dispatch at its close control",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V06",
+          "label": "Dialog fits viewport, no horizontal overflow, mobile body can scroll",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S03",
+          "label": "Native dialog scroll by Page Down actually moves the article, preserving the light sage theme",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A02",
+          "label": "Escape closes and restores keyboard focus and page state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-river",
+          "label": "Reads full correct dispatch river",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-river",
+          "label": "Close restores selected card river",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-bird",
+          "label": "Reads full correct dispatch bird",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-bird",
+          "label": "Close restores selected card bird",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-trail",
+          "label": "Reads full correct dispatch trail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-trail",
+          "label": "Close restores selected card trail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-reed",
+          "label": "Reads full correct dispatch reed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-reed",
+          "label": "Close restores selected card reed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-heron",
+          "label": "Reads full correct dispatch heron",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-heron",
+          "label": "Close restores selected card heron",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-ridge",
+          "label": "Reads full correct dispatch ridge",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-ridge",
+          "label": "Close restores selected card ridge",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-seed",
+          "label": "Reads full correct dispatch seed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-seed",
+          "label": "Close restores selected card seed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-dusk",
+          "label": "Reads full correct dispatch dusk",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-dusk",
+          "label": "Close restores selected card dusk",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q01",
+          "label": "Zero UI JavaScript exceptions or console errors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q02",
+          "label": "Zero external network requests from the file page",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "mobile": true
+      },
+      "dims": {
+        "width": 390,
+        "height": 844,
+        "viewport": 390,
+        "scroll": 390
+      },
+      "checks": [
+        {
+          "id": "V01",
+          "label": "Exact viewport, no horizontal page overflow",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V02",
+          "label": "Feature and panel are disjoint; desktop side by side, narrow widths stacked",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V03",
+          "label": "One, two, or three independent card columns at intended breakpoints",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V04",
+          "label": "Loaded hero; no article image source is anonymous",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V05",
+          "label": "Topic toggle, search, select, and lead button each at least 44 CSS px high",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S01",
+          "label": "Viewport, body, modal and content use matching native thin sage-green scrollbar colors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F01",
+          "label": "Default lists all eight in newest-first order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A01",
+          "label": "Landmarks, named toolbar group, live count and labeled inputs",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S02",
+          "label": "Native page scroll by touch swipe actually moves the viewport",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02-Habitat",
+          "label": "Habitat exact IDs, count and single selected topic",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02-Birds",
+          "label": "Birds exact IDs, count and single selected topic",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02-Trails",
+          "label": "Trails exact IDs, count and single selected topic",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03",
+          "label": "Typed case-insensitive matching with surrounding spaces",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F04",
+          "label": "Search also matches story body text",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F05",
+          "label": "Topic intersects query and exposes a zero-state reset",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F11",
+          "label": "Pinned lead is unchanged by filtering to zero results",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F06",
+          "label": "Reset clears both controls and returns keyboard focus to search",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F07",
+          "label": "Oldest sort exactly reverses the eight ISO dates",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F08",
+          "label": "Newest sort restores expected date order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F12",
+          "label": "Filter and search persist after reading; current card regains focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F09",
+          "label": "Keyboard opens the correct lead dispatch at its close control",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V06",
+          "label": "Dialog fits viewport, no horizontal overflow, mobile body can scroll",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S03",
+          "label": "Native dialog scroll by touch swipe actually moves the article, preserving the light sage theme",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A02",
+          "label": "Escape closes and restores keyboard focus and page state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-river",
+          "label": "Reads full correct dispatch river",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-river",
+          "label": "Close restores selected card river",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-bird",
+          "label": "Reads full correct dispatch bird",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-bird",
+          "label": "Close restores selected card bird",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-trail",
+          "label": "Reads full correct dispatch trail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-trail",
+          "label": "Close restores selected card trail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-reed",
+          "label": "Reads full correct dispatch reed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-reed",
+          "label": "Close restores selected card reed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-heron",
+          "label": "Reads full correct dispatch heron",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-heron",
+          "label": "Close restores selected card heron",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-ridge",
+          "label": "Reads full correct dispatch ridge",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-ridge",
+          "label": "Close restores selected card ridge",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-seed",
+          "label": "Reads full correct dispatch seed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-seed",
+          "label": "Close restores selected card seed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10-dusk",
+          "label": "Reads full correct dispatch dusk",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03-dusk",
+          "label": "Close restores selected card dusk",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q01",
+          "label": "Zero UI JavaScript exceptions or console errors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q02",
+          "label": "Zero external network requests from the file page",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    {
+      "viewport": {
+        "w": 320,
+        "h": 760,
+        "mobile": true
+      },
+      "dims": {
+        "width": 320,
+        "height": 760,
+        "viewport": 320,
+        "scroll": 320
+      },
+      "checks": [
+        {
+          "id": "V01",
+          "label": "Exact viewport, no horizontal page overflow",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V02",
+          "label": "Feature and panel are disjoint; desktop side by side, narrow widths stacked",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V03",
+          "label": "One, two, or three independent card columns at intended breakpoints",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V04",
+          "label": "Loaded hero; no article image source is anonymous",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V05",
+          "label": "Topic toggle, search, select, and lead button each at least 44 CSS px high",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S01",
+          "label": "Viewport, body, modal and content use matching native thin sage-green scrollbar colors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F01",
+          "label": "Default lists all eight in newest-first order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A01",
+          "label": "Landmarks, named toolbar group, live count and labeled inputs",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q01",
+          "label": "Zero UI JavaScript exceptions or console errors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q02",
+          "label": "Zero external network requests from the file page",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    {
+      "viewport": {
+        "w": 768,
+        "h": 900,
+        "mobile": false
+      },
+      "dims": {
+        "width": 768,
+        "height": 900,
+        "viewport": 758,
+        "scroll": 758
+      },
+      "checks": [
+        {
+          "id": "V01",
+          "label": "Exact viewport, no horizontal page overflow",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V02",
+          "label": "Feature and panel are disjoint; desktop side by side, narrow widths stacked",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V03",
+          "label": "One, two, or three independent card columns at intended breakpoints",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V04",
+          "label": "Loaded hero; no article image source is anonymous",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V05",
+          "label": "Topic toggle, search, select, and lead button each at least 44 CSS px high",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "S01",
+          "label": "Viewport, body, modal and content use matching native thin sage-green scrollbar colors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F01",
+          "label": "Default lists all eight in newest-first order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A01",
+          "label": "Landmarks, named toolbar group, live count and labeled inputs",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q01",
+          "label": "Zero UI JavaScript exceptions or console errors",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q02",
+          "label": "Zero external network requests from the file page",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "external": [],
+      "errors": []
+    },
+    {
+      "origin": "local static HTTP",
+      "checks": [
+        {
+          "id": "Q03",
+          "label": "HTTP static server renders eight dispatches, no errors and zero foreign requests",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "external": [],
+      "errors": []
+    }
+  ]
+}
